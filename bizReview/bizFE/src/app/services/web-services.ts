@@ -24,7 +24,7 @@ export class WebServices {
   }
 
   getLoremIpsum(paragraphs: number) : Observable<any> {
-    let API_key = "vv+za+RgHsTXo8vvvL+nlw==9RyEkIgssHV93UmE";
+    let API_key = "YOUR_API_KEY";
     return this.http.get<any>(
       'https://api.api-ninjas.com/v1/' 
       + 'loremipsum?paragraphs=' + paragraphs,{headers:{'X-Api-key': API_key}}
